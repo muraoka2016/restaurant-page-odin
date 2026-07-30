@@ -8,6 +8,7 @@ export default {
     filename: "main.js",
     path: path.resolve(import.meta.dirname, "dist"),
     clean: true,
+    publicPath: "/",
   },
   plugins: [
     new HtmlWebpackPlugin({
@@ -22,7 +23,7 @@ export default {
       },
       {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
-        type: "asset/resource", // Move a imagem para a pasta dist e gera a URL
+        type: "asset/resource",
       },
     ],
   },
